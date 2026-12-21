@@ -232,7 +232,7 @@
           </p>
 
           <p class="text-xs sm:text-sm text-olive-800 bg-amber-50 p-3 rounded-xl border border-amber-200">
-            ⚡ <strong>Important:</strong> Please kindly confirm your attendance (RSVP) before <strong>December 5, 2026</strong>.
+            ⚡ <strong>Important:</strong> Please kindly confirm your attendance (RSVP) before <strong>December 20, 2026</strong>.
           </p>
 
           <p class="font-serif italic text-right text-sm text-olive-700 pt-2">
@@ -313,7 +313,7 @@
       </svg>
       <div class="w-12 h-px bg-gold/40"></div>
     </div>
-    
+
     <div class="pt-4 flex flex-wrap gap-4 justify-center items-center">
       <a href="#rsvp" class="bg-gold hover:bg-gold-light text-olive-950 font-semibold px-7 py-3 rounded-full shadow-lg font-magic text-xs uppercase tracking-wider transition-all transform hover:-translate-y-0.5">
         Confirm Attendance
@@ -511,7 +511,7 @@
         <span>Important RSVP Deadline</span>
       </div>
       <h3 class="font-magic text-xl md:text-2xl mt-1">
-        Please confirm your attendance before <span class="text-white underline decoration-gold">December 5, 2026</span>
+        Please confirm your attendance before <span class="text-white underline decoration-gold">December 20, 2026</span>
       </h3>
       <p class="font-serif text-olive-200 text-sm mt-1">
         It helps us coordinate table arrangements, catering, and venue logistics well in advance.
@@ -778,7 +778,7 @@
           </div>
           <h3 class="font-magic text-lg font-bold text-olive-900 mb-2">Allergies or Special Menus</h3>
           <p class="font-serif text-olive-800 text-base leading-relaxed">
-            The entire menu will be fully catered to celiacs, vegetarians, vegans, lactose-intolerant, or any other allergies. We just kindly ask you to specify it in the RSVP form before <strong>December 5, 2026</strong>.
+            The entire menu will be fully catered to celiacs, vegetarians, vegans, lactose-intolerant, or any other allergies. We just kindly ask you to specify it in the RSVP form before <strong>December 20, 2026</strong>.
           </p>
         </div>
       </div>
@@ -937,7 +937,7 @@
     "jan": { tipo: "pareja", p1: "Gretchen", p2: "Jan", nombre: "Gretchen & Jan", saludo: "Dear Gretchen and Jan", parte: "Lestter" },
     "kris": { tipo: "individual_plus", nombre: "Kris", saludo: "Dear Kris", parte: "Lestter", acompananteNombre: "Kris's Plus One" }
   };
-  
+
   let currentGuestId = "gretchen-jan";
   let currentGuestData = INVITADOS["gretchen-jan"];
 
@@ -945,7 +945,7 @@
     try {
       let urlParams = new URLSearchParams(window.location.search);
       let inv = urlParams.get('inv');
-      
+
       if (!inv && window.location.hash.includes('?')) {
         const hashQuery = window.location.hash.split('?')[1];
         urlParams = new URLSearchParams(hashQuery);
@@ -1226,7 +1226,7 @@
   }
 
   function updateCountdown() {
-    const weddingDate = new Date('2027-02-27T12:30:00+01:00').getTime();
+    const weddingDate = new Date('2027-02-27T12:00:00+01:00').getTime();
     const now = new Date().getTime();
     const difference = weddingDate - now;
 
